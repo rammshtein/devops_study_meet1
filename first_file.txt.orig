@@ -1,0 +1,9 @@
+Test content 
+Add another line
+Add third lineadd line for test restore 
+update file for issue54321 
+<<<<<<< HEAD
+add some content differ from issueconflict branch 
+=======
+now add some content to first_file.txt from issueconflict branch 
+>>>>>>> issueconflict
